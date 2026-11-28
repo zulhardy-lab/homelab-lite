@@ -8,10 +8,6 @@ repetition. This file holds only what is specific to `homelab-lite`.
 ## Purpose
 
 Student/teaching lab repository for classmates — not part of the
-production-adjacent `homelab` / `devops-projects` pair.
-
-> Open question for the repo owner: the current AGENTS.md copies the
-> full Azure/Terraform production-governance ruleset
-> (`azure-terraform-rules.md`-equivalent content) into this teaching
-> repo unchanged. Confirm whether that standard applies here as-is,
-> in a reduced form, or not at all, before this file is finalized.
+production-adjacent `homelab` / `devops-projects` pair. Azure/Terraform
+production-governance standards (`azure-terraform-rules.md`) do not
+apply to this repository.
